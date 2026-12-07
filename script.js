@@ -227,13 +227,14 @@ function renderProject(project) {
 
 function renderProjects() {
 
-  const projectContent = projects.items && projects.items.length > 0
-    ? projects.items.map(renderProject).join("")
-    : `
+  const moreProjectsCard = `
       <div class="projects-empty">
         <p>${projects.emptyState || "I'm preparing projects to share here. Check back soon."}</p>
-      </div>
-    `;
+      </div>`;
+
+  const projectContent = projects.items && projects.items.length > 0
+    ? `${projects.items.map(renderProject).join("")}${moreProjectsCard}`
+    : moreProjectsCard;
 
   return `
     <section id="projects">

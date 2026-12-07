@@ -438,8 +438,9 @@ sup {
 
 .feature-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 10px;
   list-style: none;
   padding: 0;
   font-size: 0.875rem;
@@ -450,7 +451,7 @@ sup {
 
 .feature-list li {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
 }
 
@@ -461,6 +462,13 @@ sup {
   border-radius: 50%;
   background: var(--primary);
   flex-shrink: 0;
+  margin-top: 6px;
+}
+
+@media (max-width: 700px) {
+  .feature-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 .project .tag-list {
@@ -505,6 +513,10 @@ sup {
   text-align: center;
   padding: 20px;
   color: var(--muted-foreground);
+}
+
+.project + .projects-empty {
+  margin-top: 48px;
 }
 
 .projects-empty p {
