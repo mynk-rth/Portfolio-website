@@ -140,7 +140,7 @@ const SITE = {
     projects: {
         title: "Projects",
         subtitle: "A place for projects I can personally share.",
-        emptyState: "I'm preparing projects to share here. Check back soon.",
+        emptyState: "I'm preparing more projects to share here. Check back soon.",
 
         featuresLabel: "Key Features",
         repoLabel: "View Repository",
