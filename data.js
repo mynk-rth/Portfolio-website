@@ -14,7 +14,7 @@ const SITE = {
         "Data Science & AI/ML, specializing in Python, SQL, Pandas, exploratory data analysis, and predictive modeling.",
 
     logo: "assets/portfoliologo.jpg",
-    resume: "assets/resume.docx",
+    resume: "assets/resume.pdf",
     resumeFileName: "Mayank_Rathore_Resume.docx",
 
 
