@@ -171,6 +171,19 @@ const SITE = {
                     "Created data visualizations to identify patterns, interpret results, and communicate findings.",
                 ],
             },
+            {
+                role: "Junior Software Developer Trainee",
+                company: "SRF Foundation",
+                period: "July 2026 - Sep 2026",
+
+                points: [
+                    "Completed a 3-month professional training program in software development.",
+                    "Participated in an SBI-funded(SBIF) training program.",
+                    "Associated with the Skill India initiative.",
+                    "Certification: NSDC Certified.",
+                    "Under: Skill India Mission, Ministry of Skill Development & Entrepreneurship, Government of India.",
+                ],
+            }
         ],
     },
 
