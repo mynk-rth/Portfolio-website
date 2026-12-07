@@ -8,7 +8,7 @@
 const SITE = {
 
     // Basic website details
-    title: "Mayank Rathore - Data Science Intern",
+    title: "Mayank Rathore - Data Science Trainee ",
 
     description:
         "Data Science & AI/ML, specializing in Python, SQL, Pandas, exploratory data analysis, and predictive modeling.",
@@ -20,7 +20,7 @@ const SITE = {
 
     // Hero section
     hero: {
-        badge: "Data Science Intern",
+        badge: "Data Science Trainee ",
         name: "Mayank Rathore",
         role: "Data Science & AI/ML",
 
@@ -52,7 +52,7 @@ const SITE = {
         paragraphs: [
             "Dedicated Data Science enthusiast with a strong foundation in Python, SQL, and Machine Learning. Focused on analyzing complex datasets, uncovering meaningful patterns, and developing data-driven solutions that address real-world challenges.",
 
-            "Currently working at Numeric Infosystem as a Data Science Intern, specializing in exploratory data analysis, predictive modeling, and data visualization. Applying statistical techniques and machine learning algorithms to transform raw data into actionable insights, with a focus on building reliable, data-driven solutions.",
+            "Currently working at Numeric Infosystem as a Data Science Trainee , specializing in exploratory data analysis, predictive modeling, and data visualization. Applying statistical techniques and machine learning algorithms to transform raw data into actionable insights, with a focus on building reliable, data-driven solutions.",
         ],
 
         cards: [
@@ -157,7 +157,7 @@ const SITE = {
 
         items: [
             {
-                role: "Data Science Intern",
+                role: "Data Science Trainee ",
                 company: "Numeric Infosystem Pvt Ltd",
                 period: "Jan 2026 – Present",
 
