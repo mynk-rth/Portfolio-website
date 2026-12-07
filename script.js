@@ -229,7 +229,7 @@ function renderProjects() {
 
   const moreProjectsCard = `
       <div class="projects-empty">
-        <p>${projects.emptyState || "I'm preparing projects to share here. Check back soon."}</p>
+        <p>${projects.emptyState || "I'm preparing more projects to share here. Check back soon."}</p>
       </div>`;
 
   const projectContent = projects.items && projects.items.length > 0
